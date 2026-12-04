@@ -28,17 +28,3 @@ Não devemos mutar o estado diretamente, como em `carrinho.push(item)`, porque o
 
 O spread operator, como em `[...carrinho, item]`, cria um novo array com os itens anteriores e o novo item. Essa nova referência deixa explícita a mudança para o React, preserva o array anterior e torna as atualizações mais previsíveis.
 
-## Entrega no GitHub
-
-Depois de criar um repositório vazio no GitHub, publique o projeto com:
-
-```bash
-git init
-git add .
-git commit -m "Cria app Compra Leve com React e Tailwind"
-git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
-git push -u origin main
-```
-
-Substitua `SEU_USUARIO` e `SEU_REPOSITORIO` pelos dados do repositório e compartilhe o link do GitHub junto com a entrega.
